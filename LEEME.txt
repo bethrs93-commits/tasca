@@ -1,0 +1,32 @@
+TASCA v0.9.4 — VENTAS POR MESA Y CONTROL INTERNO
+
+INSTALACIÓN
+1. Abre la versión anterior y exporta una copia de seguridad JSON.
+2. Conserva esa copia y la versión anterior.
+3. Descarga TASCA_v0.9.4.html completo desde Google Drive. NO uses la vista previa de Drive: muestra código, no ejecuta TASCA.
+4. Guarda el HTML en una carpeta fija y ábrelo desde Windows con Chrome.
+5. Si tus datos no aparecen, ve a Copias y datos para importar la copia JSON. Revisa primero la vista previa.
+
+NOVEDADES
+- El menú lateral cambia de «Ventas y mesas» a «Ventas».
+- Pestaña «Ventas en mesa»: filtros Sala y Terraza, además de otras zonas que hayas creado.
+- Las mesas aparecen visualmente y muestran si están libres o tienen cuenta abierta.
+- Al pulsar una mesa libre se pide el número de comensales.
+- Al pulsar una mesa abierta se muestra la carta, agrupada por categorías, y su cuenta.
+- Los platos se incorporan pulsando sobre ellos; cada línea permite editar cantidad, unidades invitadas o quitar el plato.
+- Los precios, nombres, categorías y tipos de IGIC quedan copiados cuando se abre la cuenta. Modificar después Carta y precios NO cambia cuentas abiertas ni cerradas.
+- Métodos de pago internos: efectivo, tarjeta o mixto; en el mixto ambos importes deben sumar el total.
+- Proforma imprimible claramente marcada como NO FISCAL.
+- Solicitud de factura simplificada o completa: datos preparados para trasladar al TPV, no son una factura emitida por TASCA.
+- Historial de cuentas cerradas con desglose e incorporación de referencia emitida por el TPV.
+
+LIMITACIONES MUY IMPORTANTES
+Esta aplicación local no procesa pagos reales, no comunica con terminales de tarjeta, no genera tickets ni facturas fiscales y no cumple por sí misma las obligaciones de un software de facturación conforme. La factura simplificada o completa se EMITE EN EL TPV CONFORME. La pantalla solo registra una solicitud y un medio de pago declarado. No dupliques los ingresos con los cierres importados del TPV.
+No introduzcas NIF, domicilios o datos de clientes reales en el prototipo local antes de implantar autenticación, privacidad y almacenamiento seguro.
+La proforma no tiene validez fiscal. No es un justificante de cobro.
+En cuentas anteriores abiertas antes de v0.9.4, TASCA no puede reconstruir de manera fiable cómo era la carta en la fecha de apertura: conserva los platos y precios ya anotados y utiliza el catálogo disponible cuando abre esa cuenta por primera vez con esta versión, señalándolo.
+Los datos se guardan en el navegador; realiza copias JSON frecuentes.
+
+PRUEBAS
+Se han probado en navegador automatizado: selección de zona y mesa, apertura, comensales, categorías, adición, edición, invitación, precios históricos, importes mixtos que cuadran/no cuadran, cierre, archivo JSON, proforma, solicitud de factura completa, referencia TPV y regresión de reservas.
+Pruebas automatizadas con página aislada: no sustituyen la validación final con tus datos reales y tu navegador.

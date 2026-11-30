@@ -1,0 +1,17 @@
+node_modules
+.output
+.nitro
+.tanstack
+.vinxi
+dist
+data/
+.e2e-data/
+test-results/
+playwright-report/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+!.env.example
+.DS_Store

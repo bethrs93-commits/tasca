@@ -1,0 +1,8 @@
+docs/demo
+drizzle
+.output
+.e2e-data
+test-results
+playwright-report
+src/routeTree.gen.ts
+package-lock.json
